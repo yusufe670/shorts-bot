@@ -1,6 +1,6 @@
 # 📊 Kanal Performans Raporu
 
-**Video sayısı:** 218  |  **Toplam izlenme:** 235  |  **Video başı ort.:** 1
+**Video sayısı:** 227  |  **Toplam izlenme:** 235  |  **Video başı ort.:** 1
 
 ## 🏆 En çok izlenen 10 video
 
@@ -19,9 +19,9 @@
 
 ## 📈 Seri bazında ortalama izlenme (kazananı çoğalt)
 
-- **night_city_cars**: ort. 2 izlenme (36 video)
-- **supercar_speed**: ort. 2 izlenme (36 video)
-- **race_track**: ort. 1 izlenme (37 video)
-- **drift_smoke**: ort. 1 izlenme (36 video)
-- **rally_offroad**: ort. 0 izlenme (36 video)
-- **motorcycle_race**: ort. 0 izlenme (37 video)
+- **night_city_cars**: ort. 2 izlenme (38 video)
+- **supercar_speed**: ort. 2 izlenme (37 video)
+- **race_track**: ort. 1 izlenme (38 video)
+- **drift_smoke**: ort. 1 izlenme (38 video)
+- **rally_offroad**: ort. 0 izlenme (38 video)
+- **motorcycle_race**: ort. 0 izlenme (38 video)

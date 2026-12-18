@@ -1,5 +1,5 @@
 {
-  "next_index": 0,
+  "next_index": 1,
   "made": [
     {
       "index": 0,
@@ -1677,6 +1677,13 @@
       "video_id": "YZ8gKWkTP74",
       "title": "3AM Drive Hits Different 🌃 Pure Vibes #shorts",
       "series": "night_city_cars",
+      "date": "2026-12-18"
+    },
+    {
+      "index": 0,
+      "video_id": "sbK7OsKx1f0",
+      "title": "The Detail Millions Missed 🏎️ Wait For It... #shorts",
+      "series": "supercar_speed",
       "date": "2026-12-18"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "next_index": 3,
+  "next_index": 4,
   "made": [
     {
       "index": 0,
@@ -1783,6 +1783,13 @@
       "title": "The Moment Physics Broke 🏍️ Watch Closely #shorts",
       "series": "motorcycle_race",
       "date": "2026-12-30"
+    },
+    {
+      "index": 3,
+      "video_id": "TyAeDb4i-X8",
+      "title": "This Drift Shouldn't Be Possible 💨 #shorts",
+      "series": "drift_smoke",
+      "date": "2027-01-01"
     }
   ]
 }
